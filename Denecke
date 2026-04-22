@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>scatzhy patotie! ♡/title>
+    <style>
+        body { background: #fff5f5; font-family: 'Arial', sans-serif; text-align: center; color: #d63384; padding: 20px; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0; }
+        .photo { width: 100%; border-radius: 10px; } /* Ganti dengan URL foto Anda */
+        .btn { background: #ff4d6d; color: white; padding: 10px 20px; border: none; border-radius: 25px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hai Sayang! ❤️</h1>
+        <div class="gallery">
+            <!-- Ganti src dengan link foto kalian -->
+            <img src="foto1.jpg" class="photo">
+            <img src="foto2.jpg" class="photo">
+        </div>
+        <h3>Kisah Kita...</h3>
+        <p>Dari pertama kali ketemu sampai hari ini, setiap detik sama kamu itu berharga banget...</p>
+        <button class="btn" onclick="alert('I Love You!')">Klik Jika Sayang</button>
+    </div>
+</body>
+</html>
